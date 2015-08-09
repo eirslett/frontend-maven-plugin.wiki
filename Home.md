@@ -41,6 +41,10 @@ Example:
 
 * `karmaConfPath` - the path to the karma configuration file, defaults to `karma.conf.js`
 
+# Support for io.js
+
+There's a way to make this plugin work, with the download-maven-plugin:
+https://github.com/eirslett/frontend-maven-plugin/issues/136
 
 # Blogs mentioning this plugin
 
