@@ -51,3 +51,27 @@ https://github.com/eirslett/frontend-maven-plugin/issues/136
 1. http://wicketinaction.com/2014/07/build-resources-with-node.js/ - describes how to use frontend-maven-plugin for building, watching and live reloading Less and JavaScript resources in Apache Wicket application
 
 2. http://supposed.nl/2014/06/02/integrate-gulp-and-grunt-into-your-maven-build.html - Integrate Gulp And Grunt Into Your Maven Build
+
+## Maven 2
+
+In case you need to work with Maven 2 instead of Maven 3, you can use the Frontend-Maven-Plugin up to version 0.0.22 and add 
+an additional dependency in the plugin configuration to plexus-utils like so:
+```xml
+<plugins>
+    <plugin>
+        <groupId>com.github.eirslett</groupId>
+        <artifactId>frontend-maven-plugin</artifactId>
+        <!-- Use the latest possible version:
+        https://repo1.maven.org/maven2/com/github/eirslett/frontend-maven-plugin/ -->
+        <version>0.0.22</version> <!-- last version supported by maven 2 -->
+        <dependencies>
+            <dependency>
+                <groupId>org.codehaus.plexus</groupId>
+                <artifactId>plexus-utils</artifactId>
+                <version>2.1</version>
+            </dependency>
+        </dependencies>
+        ...
+    </plugin>
+...
+```
