@@ -41,6 +41,18 @@ Example:
 
 * `karmaConfPath` - the path to the karma configuration file, defaults to `karma.conf.js`
 
+# Environment Variables
+
+You can add an `<environmentVariables>` element to the configuration element of gulp, grunt or karma to pass additional variables that will be accessible using `process.env`. For example:
+
+```xml
+<configuration>
+    <environmentVariables>
+        <OUTPUT_DIR>${project.build.directory}</OUTPUT_DIR>
+    </environmentVariables> 
+</configuration>
+```
+
 # Support for io.js
 
 There's a way to make this plugin work, with the download-maven-plugin:
