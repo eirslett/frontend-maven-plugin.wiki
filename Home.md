@@ -64,9 +64,9 @@ https://github.com/eirslett/frontend-maven-plugin/issues/136
 
 2. http://supposed.nl/2014/06/02/integrate-gulp-and-grunt-into-your-maven-build.html - Integrate Gulp And Grunt Into Your Maven Build
 
-## Maven 2
+## Maven 2 or 3.0
 
-In case you need to work with Maven 2 instead of Maven 3, you can use the Frontend-Maven-Plugin up to version 0.0.22 and add 
+In case you need to work with Maven 2 instead of Maven 3.1, you can use the Frontend-Maven-Plugin up to version 0.0.22 and add 
 an additional dependency in the plugin configuration to plexus-utils like so:
 ```xml
 <plugins>
