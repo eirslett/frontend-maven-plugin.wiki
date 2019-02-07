@@ -17,8 +17,9 @@ Each plugin goal has different configuration options.
 ## install-node-and-npm
 
 * `nodeVersion` - the version of node to install
-* `npmVersion` - the version of npm to install
-* `downloadRoot` (optional) - where to download node and npm from, defaults to http://nodejs.org/dist/
+* `npmVersion` (optional with node version >= 4.0.0) - the version of npm to install. Defaults to using npm provided by node distribution
+* `downloadRoot` (optional) - where to download node and npm from. Defaults to http://nodejs.org/dist/
+* `npmDownloadRoot` (optional) - where to download npm from. Defaults to https://registry.npmjs.org/npm/-/ if npmVersion is specified, or downloadRoot if both npmVersion and downloadRoot is specified.
 
 ## npm
 
