@@ -62,16 +62,11 @@ You can add an `<environmentVariables>` element to the configuration element of 
 </configuration>
 ```
 
-# Support for io.js
-
-There's a way to make this plugin work, with the download-maven-plugin:
-https://github.com/eirslett/frontend-maven-plugin/issues/136
-
 # Blogs mentioning this plugin
 
 1. http://wicketinaction.com/2014/07/build-resources-with-node.js/ - describes how to use frontend-maven-plugin for building, watching and live reloading Less and JavaScript resources in Apache Wicket application
 
-2. http://supposed.nl/2014/06/02/integrate-gulp-and-grunt-into-your-maven-build.html - Integrate Gulp And Grunt Into Your Maven Build
+2. https://web.archive.org/web/20140606070610/http://supposed.nl/2014/06/02/integrate-gulp-and-grunt-into-your-maven-build.html - Integrate Gulp And Grunt Into Your Maven Build
 
 ## Maven 2 or 3.0
 
