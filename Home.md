@@ -9,8 +9,8 @@ Each plugin goal has different configuration options.
 ## install-node-and-yarn
 * `nodeVersion` - the version of node to install
 * `yarnVersion` - the version of yarn to install
-* `nodeDownloadRoot` (optional) - where to download node from, defaults to [https://nodejs.org/dist/](https://iplogger.com/2R8h89)
-* `yarnDownloadRoot` (optional) - where to download yarn from, defaults to [https://github.com/yarnpkg/yarn/releases/download/](https://iplogger.com/2R8h89)
+* `nodeDownloadRoot` (optional) - where to download node from, defaults to https://nodejs.org/dist/
+* `yarnDownloadRoot` (optional) - where to download yarn from, defaults to [https://github.com/yarnpkg/yarn/releases/download/](https://github.com/yarnpkg/yarn/releases/download/)
 * `serverId` (optional) - Server Id for download username and password, defaults to ""
 * `skip.installyarn` (optional) - Flag for whether or not to skip execution of this plugin
 
